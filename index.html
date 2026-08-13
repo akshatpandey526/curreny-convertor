@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .w3-tangerine {
+            font-family: 'Tangerine', serif;
+        }
+    </style>
+</head>
+
+<body class="w3-khaki w3-display-middle">
+    <div class="w3-container w3-white w3-round-xlarge" style="height: 400px; width:350px;">
+        <h1 class="w3-text-center w3-tangerine w3-xxlarge" style="font-weight: bolder; letter-spacing: 2px;">Currency
+            Converter</h1>
+        <form>
+            <fieldset>
+                <legend>Enter Amount</legend>
+                <input class="w3-input" value="1" style="border: none; outline: none;" id="enterAmount"type="text">
+            </fieldset>
+            <div class="w3-flex dropdown" style="justify-content: space-between;margin-top: 1.3rem; align-items: center;">
+                <div>
+                    <h5>From</h5>
+                    <div class="w3-flex From" style="align-items: center; gap: 5px;">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="img" style="height: 25px; width:35px;">
+                        <select name="From" >
+                        </select>
+                    </div>
+                </div>
+                <div><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
+                <div>
+                    <h5>To</h5>
+                    <div class="w3-flex To" style="align-items: center; gap: 5px;">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="img" style="height: 25px; width:35px;">
+                        <select name="To" >
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <p style="margin-top: 1.5rem;" class="msg">1 USD = 83.5687841333 INR</p>
+            <button class="w3-button w3-red w3-text-white w3-block w3-round-large" style="margin-top: 1.5rem;">GET EXCHANGE RATE</button>
+        </form>
+    </div>
+    <script src="Countries.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
